@@ -9,6 +9,8 @@
 > - curseforge 和 modrinth 要求资源包含游戏版本，  
 故填写 `velocity` 版本为 `1.20.1`，具体对应的 `velocity` 版本号请查看文件名
 
+---
+
 > [!tip]
 > `Spigot` 版本
 >
