@@ -1,15 +1,9 @@
 # Welcome to the QueQiao wiki
 
-## 版本说明
+## 弃用
 
-`0.3.0` 及以上版本请参考 [`ApiFox QueQiao`](https://queqiao.apifox.cn/)
-
-当前文档适用于 `0.3.0` 及以下版本
-
-- [`API`](https://github.com/17TheWord/QueQiao/wiki/5.-API) 适用于 `0.2.11` 及以上版本
-- [`V1 API 归档`](https://github.com/17TheWord/QueQiao/wiki/9.-V1-API%E5%BD%92%E6%A1%A3) 适用于 `0.2.7` 及以下版本
-
-本文档 Event 部分适用于 `0.3.0` 及以下版本
+> [!warning]
+> 当前 Wiki 已弃用，请前往全新的 [文档](https://queqiao-docs.pages.dev/) 获取更多信息
 
 ## 服务端说明
 
